@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./social-link-profile/assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Social links profile</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    @font-face {
+        font-family:'Inter-VariableFont';
+        src: url(./social-link-profile/assets/fonts/Inter-VariableFont_slnt\,wght.ttf) format('truetype');
+    }
+
+    body{
+      max-width: 3260px;
+        margin: 0;
+        padding: 0;
+        background-color: hsl(0, 0%, 8%);
+        font-family: 'Inter-VariableFont', sans-serif;
+        color: hsl(0, 0%, 100%);
+    }
+
+    .container{
+      margin: auto;
+        height: 95vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .content{
+        padding: 20px;
+        background-color: hsl(0, 0%, 12%);
+        width: 300px;
+        display: flex;  
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    .content img{
+        width: 70px;
+        border-radius: 50%;
+    }
+
+    h1{
+        margin-top: 20px;
+        font-size: 1.5rem;
+        text-align: center;
+        font-size: 20px;
+      }
+
+    .address{
+        color: hsl(75, 94%, 57%);
+        text-align: center;
+        margin-top: .5px;
+        font-size: 13px;
+    }
+
+    .btn{
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+      width: 270px;
+    }
+
+    p{
+      font-size: 13px;
+    }
+
+    .btn button{
+        margin: 7px 0;
+        padding: 10px;
+        width: 100%;
+        background-color: hsl(0, 0%, 20%);
+        color: hsl(0, 0%, 100%);
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover{
+        background-color: hsl(75, 94%, 57%);
+        color: hsl(0, 0%, 8%);
+        transition: all 0.3s ease;
+    }
+  </style>
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+              <img src="./social-link-profile/assets/images/avatar-jessica.jpeg" alt="jessica">
+              <h1>Jessica Randall</h1>
+              <p class="address">London, United Kingdom</p>
+              <p>"Front-end developer and avid reader."</p>
+              <div class="btn">
+                <button>GitHub</button>
+                <button>Frontend Mentor</button>
+                <button>LinkedIn</button>
+                <button>Twitter</button>
+                <button>Instagram</button>
+              </div>
+        </div>
+    </div>
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div>
+</body>
+</html>
